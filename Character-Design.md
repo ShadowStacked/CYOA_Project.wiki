@@ -23,4 +23,4 @@
 ## Final Boss 
 ### (logia user: while transformed is true, they can only be hurt if the player has haki points)
 * Derived from base character class
-* Transformed: Int (determines if they are vulnerable at that time, starts at 100 at initial transformation, goes down 20 each successful hit)
+* transformed: Int (determines if they are vulnerable at that time, starts at 100 at initial transformation, goes down 20 each successful hit)
