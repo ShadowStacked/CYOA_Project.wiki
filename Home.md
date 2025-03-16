@@ -5,6 +5,12 @@ Welcome to the CYOA_Project wiki!
 🔹 Branching Strategy (Feature Branch Workflow)
 Each person should follow a structured approach using branches.
 
+> Visualization of Git Branches
+main  ← (Stable project)
+   ├── feature-character-movement  ← (Someone works on movement)
+   ├── feature-attack-system  ← (Someone adds attack mechanics)
+   └── bugfix-health-bar  ← (Someone fixes the UI)
+
 📌 General Flow With Example
 
 > Run these commands in Visual Studio or VS Code console ( CTRL + ` to open console)
