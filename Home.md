@@ -19,21 +19,20 @@ Each person should follow a structured approach using branches.
 
 ## Make Changes & Commit
 
-git add .
-git commit -m "Added character attack functionality"
+1. git add .
+2. git commit -m "Added character attack functionality"
 
 ## Push the Branch to GitHub
 
-git push origin feature-character-attack
+1. git push origin feature-character-attack1. 
 
 ## Create a Pull Request (PR) on GitHub
 
-Go to GitHub and open a pull request (PR).
-Assign someone to review it.
-Once approved, merge it into main.
+1. Go to GitHub and open a pull request (PR).
+2. Assign someone to review it.
+3. Once approved, merge it into main.
 
 ## Pull Latest Changes Before Working Again
 
-
-git checkout main
-git pull origin main
+1. git checkout main
+2. git pull origin main
