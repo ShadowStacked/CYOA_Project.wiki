@@ -14,8 +14,8 @@ Each person should follow a structured approach using branches.
 
 ## Create a Branch for a Task
 
-git checkout -b feature-character-attack
-(Use descriptive branch names like feature-ui, fix-bug-movement, etc.)
+1. git checkout -b feature-character-attack
+2. (Use descriptive branch names like feature-ui, fix-bug-movement, etc.)
 
 ## Make Changes & Commit
 
