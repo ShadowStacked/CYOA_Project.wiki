@@ -25,15 +25,15 @@ git commit -m "Added character attack functionality"
 ## Push the Branch to GitHub
 
 git push origin feature-character-attack
-Create a Pull Request (PR) on GitHub
+
+## Create a Pull Request (PR) on GitHub
 
 Go to GitHub and open a pull request (PR).
 Assign someone to review it.
 Once approved, merge it into main.
-Pull Latest Changes Before Working Again
 
-sh
-Copy
-Edit
+## Pull Latest Changes Before Working Again
+
+
 git checkout main
 git pull origin main
