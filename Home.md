@@ -6,33 +6,24 @@ Welcome to the CYOA_Project wiki!
 Each person should follow a structured approach using branches.
 
 📌 General Flow
-Clone the Repo
 
-sh
-Copy
-Edit
+## Clone the Repo
+
 git clone https://github.com/your_username/your_repo.git
 cd your_repo
-Create a Branch for a Task
 
-sh
-Copy
-Edit
+## Create a Branch for a Task
+
 git checkout -b feature-character-attack
 (Use descriptive branch names like feature-ui, fix-bug-movement, etc.)
 
-Make Changes & Commit
+## Make Changes & Commit
 
-sh
-Copy
-Edit
 git add .
 git commit -m "Added character attack functionality"
-Push the Branch to GitHub
 
-sh
-Copy
-Edit
+## Push the Branch to GitHub
+
 git push origin feature-character-attack
 Create a Pull Request (PR) on GitHub
 
