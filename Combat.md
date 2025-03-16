@@ -1,4 +1,5 @@
 # General
+* For this game, only the player character has a haki
 * Once player character gets haki they have a finite amount of haki points
 * Using special attack uses up haki points
 * Defending against special attacks uses haki points
