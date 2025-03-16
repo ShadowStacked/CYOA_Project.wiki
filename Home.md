@@ -9,8 +9,8 @@ Each person should follow a structured approach using branches.
 
 ## Clone the Repo
 
-1. git clone https://github.com/your_username/your_repo.git
-2. cd your_repo
+1. git clone https://github.com/your_username/your_remote_repo.git (the repo on github.com)
+2. cd your_remote_repo
 
 ## Create a Branch for a Task
 
@@ -19,7 +19,8 @@ Each person should follow a structured approach using branches.
 
 ## Make Changes & Commit
 
-1. git add .
+1. Make your changes/additions
+2. git add .
 2. git commit -m "Added character attack functionality"
 
 ## Push the Branch to GitHub
