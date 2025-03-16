@@ -5,7 +5,7 @@ Welcome to the CYOA_Project wiki!
 🔹 Branching Strategy (Feature Branch Workflow)
 Each person should follow a structured approach using branches.
 
-📌 General Flow
+📌 General Flow With Example
 
 ## Clone the Repo
 
@@ -14,7 +14,7 @@ Each person should follow a structured approach using branches.
 
 ## Create a Branch for a Task
 
-1. git checkout -b feature-character-attack
+1. git checkout -b feature-character-attack 
 2. (Use descriptive branch names like feature-ui, fix-bug-movement, etc.)
 
 ## Make Changes & Commit
