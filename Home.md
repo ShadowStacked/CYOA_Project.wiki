@@ -9,8 +9,8 @@ Each person should follow a structured approach using branches.
 
 ## Clone the Repo
 
-git clone https://github.com/your_username/your_repo.git
-cd your_repo
+1. git clone https://github.com/your_username/your_repo.git
+2. cd your_repo
 
 ## Create a Branch for a Task
 
