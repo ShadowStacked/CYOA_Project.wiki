@@ -7,6 +7,8 @@ Each person should follow a structured approach using branches.
 
 📌 General Flow With Example
 
+> Run these commands in Visual Studio or VS Code console ( CTRL + ` to open console)
+
 ## Clone the Repo
 
 1. git clone https://github.com/your_username/your_remote_repo.git (the repo on github.com)
