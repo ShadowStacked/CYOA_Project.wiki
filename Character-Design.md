@@ -1,13 +1,13 @@
 ## Base Character Class
-* Name: String
-* Base_Health: Int/Float
-* Base_Attack: Int/Float
-* Special_Attack: Int/Float (fruit attack, 0 if character has leopard fruit)
-* Defense: Int/Float
-* Speed: Int/Float
-* Fruit_Ability: String (leopard, acid, or salt) 
-* Haki_Points: Int (1 - 10)
-* Weapon: Weapon class (will take an enum of either sword, gun, or fists) 
+* name: String
+* base_health: Int/Float
+* base_attack: Int/Float
+* special_attack: Int/Float (fruit attack, 0 if character has leopard fruit)
+* defense: Int/Float
+* speed: Int/Float
+* fruit_ability: String (leopard, acid, or salt) 
+* haki_points: Int (1 - 10)
+* weapon: Weapon class (will take an enum of either sword, gun, or fists) 
 
 ## Player Character
 * Derived from base character class
