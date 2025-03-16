@@ -11,10 +11,14 @@ Each person should follow a structured approach using branches.
 
 ## Clone the Repo
 
+> Initially to get the project on your local machine
+
 1. git clone https://github.com/your_username/your_remote_repo.git (the repo on github.com)
 2. cd your_remote_repo
 
 ## Create a Branch for a Task
+
+> A copy of the main project where you can work on changes without affecting the original code
 
 1. git checkout -b feature-character-attack 
 2. (Use descriptive branch names like feature-ui, fix-bug-movement, etc.)
