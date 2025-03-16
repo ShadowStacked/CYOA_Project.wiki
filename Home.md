@@ -5,11 +5,12 @@ Welcome to the CYOA_Project wiki!
 🔹 Branching Strategy (Feature Branch Workflow)
 Each person should follow a structured approach using branches.
 
-> Visualization of Git Branches
-main  ← (Stable project)
-   ├── feature-character-movement  ← (Someone works on movement)
-   ├── feature-attack-system  ← (Someone adds attack mechanics)
-   └── bugfix-health-bar  ← (Someone fixes the UI)
+### Visualization of Git Branches
+
+#### main  ← (Stable project)
+#### ├── feature-character-movement  ← (Someone works on movement)
+#### ├── feature-attack-system  ← (Someone adds attack mechanics)
+#### └── bugfix-health-bar  ← (Someone fixes the UI)
 
 📌 General Flow With Example
 
@@ -46,6 +47,8 @@ main  ← (Stable project)
 3. Once approved, merge it into main.
 
 ## Pull Latest Changes Before Working Again
+
+> Go to main branch on your local machine, pull the latest version from github
 
 1. git checkout main
 2. git pull origin main
