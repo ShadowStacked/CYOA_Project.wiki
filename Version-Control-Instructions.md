@@ -52,6 +52,10 @@ Each person should follow a structured approach using branches.
 1. git checkout main
 2. git pull origin main
 
+* ✅ Always pull (git pull origin main) before starting new work
+* ✅ Keeps your code up to date
+* ✅ Prevents conflicts when merging later
+
 ## Handling Merge Conflicts
 
 If GitHub says there’s a merge conflict, fix it by:
