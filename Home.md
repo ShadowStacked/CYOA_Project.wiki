@@ -29,6 +29,8 @@ Each person should follow a structured approach using branches.
 
 ## Make Changes & Commit
 
+> Make your changes/additions on your local copy of the project in the branch you just created, add the changes to stage them for commit, then commit them
+
 1. Make your changes/additions
 2. git add .
 2. git commit -m "Added character attack functionality"
@@ -38,6 +40,8 @@ Each person should follow a structured approach using branches.
 1. git push origin feature-character-attack1. 
 
 ## Create a Pull Request (PR) on GitHub
+
+> For reviewing the changes before merging them into the main branches code
 
 1. Go to GitHub and open a pull request (PR).
 2. Assign someone to review it.
