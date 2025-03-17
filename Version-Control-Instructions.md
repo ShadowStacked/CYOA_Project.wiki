@@ -16,7 +16,7 @@ Each person should follow a structured approach using branches.
 > Initially to get the project on your local machine
 
 1. git clone https://github.com/ShadowStacked/CYOA_Project.git (the repo on github.com)
-2. cd your_remote_repo
+2. cd CYOA_Project
 
 ### Create a Branch for a Task
 
