@@ -7,10 +7,7 @@ Each person should follow a structured approach using branches.
 
 ### Visualization of Git Branches
 
-#### main  ← (Stable project)
-#### ├── feature-character-movement  ← (Someone works on movement)
-#### ├── feature-attack-system  ← (Someone adds attack mechanics)
-#### └── bugfix-health-bar  ← (Someone fixes the UI)
+![image](https://github.com/user-attachments/assets/9bea9cb7-c23a-4276-8a0e-3ce8b4f05e4e)
 
 📌 General Flow With Example
 
