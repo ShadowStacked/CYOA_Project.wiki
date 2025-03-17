@@ -51,3 +51,20 @@ Each person should follow a structured approach using branches.
 
 1. git checkout main
 2. git pull origin main
+
+## Handling Merge Conflicts
+
+If GitHub says there’s a merge conflict, fix it by:
+
+
+1. git checkout main
+1. git pull origin main
+1. git checkout feature-branch
+1. git merge main
+
+Then manually resolve conflicts and:
+
+
+1. git add .
+1. git commit -m "Fixed merge conflicts"
+1. git push origin feature-branch
