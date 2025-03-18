@@ -4,3 +4,8 @@
 * Using special attack uses up haki points
 * Defending against special attacks uses haki points
 * How much haki points you have at the moment affects the damage you take/give
+
+* Turn based combat
+* player starts first 
+* combat continues until either all enemies health is 0 or less, or players health is 0 or less 
+* (while playerHealth > 0 AND Any(enemy.health >= 0 for enemy in enemies)):
